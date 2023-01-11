@@ -1,1 +1,2 @@
-Welcome to the sword-admin wiki!
+SwordAdmin是一套基于Webman开发的高性能快速开发框架，已实现RBAC整套逻辑。
+可简单部署直接上手开发你的应用。
